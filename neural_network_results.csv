@@ -1,0 +1,2 @@
+Model,Validation Accuracy,Validation Precision,Validation Recall,Validation F1-score,Test Accuracy,Test Precision,Test Recall,Test F1-score
+Tuned Neural Network,0.6769089082384461,0.6158350305498982,0.6945826952526799,0.6528427491903562,0.6757922056176483,0.614156601064279,0.6959226646248086,0.6524879974873244

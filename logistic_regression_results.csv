@@ -1,0 +1,2 @@
+Model,Validation Accuracy,Validation Precision,Validation Recall,Validation F1-score,Test Accuracy,Test Precision,Test Recall,Test F1-score
+Logistic Regression,0.6510800401875418,0.6148244756004783,0.5414433384379785,0.5758053844979388,0.6488341914688769,0.6102838778789502,0.5452718223583461,0.5759490471617045

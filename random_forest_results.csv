@@ -1,0 +1,2 @@
+Model,Validation Accuracy,Validation Precision,Validation Recall,Validation F1-score,Test Accuracy,Test Precision,Test Recall,Test F1-score
+Random Forest ,0.6782903549899532,0.610777002646139,0.7290390505359877,0.6646886862428553,0.6807317175268952,0.6129213033384037,0.7327718223583461,0.6675094816687737
